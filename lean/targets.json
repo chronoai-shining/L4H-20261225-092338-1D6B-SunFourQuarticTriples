@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261225-092338-1D6B-SunFourQuarticTriples",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "109e78f55ed1c9405a0f486e1523c2d106056980026b84a23035b9e06f7463de",
+      "source": {
+        "revision": "3fbb8c71bd3d64a4dc8671052f7389861da85fc7",
+        "path": "README.md",
+        "sha256": "1375aae0d082d92fff5df1c3e12475aff112af6eafd9b86f94f981bde67454f6",
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A349945, revision thirty-five, line eight, Conjecture two for the four ordered triples.",
+        "prior_credit": "Zhi-Wei Sun posed the second conjecture. Smaran Reddy Damugatla reports computational checks for all four choices."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each $(a,b,c)\\in\\{(1,2,4),(2,1,1),(6,1,1),(6,1,6)\\}$ and every nonnegative integer $n$, are there nonnegative integers $x,y,z,w$ such that\n$$n=ax^4+by^2+\\frac{cz^4+w^2}{5}\\,?$$",
+          "title": "Four choices of coefficients for fourth powers and squares with denominator five",
+          "value": "The question tests universality after varying the weights while keeping a common denominator."
+        },
+        "zh": {
+          "statement": "对每个 $(a,b,c)\\in\\{(1,2,4),(2,1,1),(6,1,1),(6,1,6)\\}$ 和每个非负整数 $n$，是否都存在非负整数 $x,y,z,w$ 满足\n$$n=ax^4+by^2+\\frac{cz^4+w^2}{5}\\,?$$",
+          "title": "分母为五的四次幂与平方和的四组系数",
+          "value": "问题考察分母固定时，改变各项权重能否保持对所有非负整数的表示能力。"
+        }
+      }
+    }
+  }
 }
