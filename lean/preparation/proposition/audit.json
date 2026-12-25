@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At index zero the tuple of four zeros works for every coefficient choice.",
+      "clause": "inputs",
+      "conclusion": "Each index must have witnesses for every admitted coefficient choice.",
+      "definitions": "Nat is the source's sequence zero, one, two and so on.",
+      "dependencies": "Natural quantification is combined with the explicit finite coefficient membership condition.",
+      "hypotheses": "There is no upper bound, parity restriction or extra premise on the index.",
+      "nonvacuity": "At index one the independently checked enumeration finds a witness for every listed choice.",
+      "quantifiers": "The universal index n ranges over every nonnegative integer for every listed coefficient choice.",
+      "scope_and_credit": "This is Sun's statement on line 8, limited to the 4 displayed coefficient choices.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The all-zero witness handles the included endpoint n equal to zero.",
+      "clause": "witness",
+      "conclusion": "A witness meets the cleared arithmetic equation for that coefficient choice.",
+      "definitions": "The entries x and z have exponent four, while y and w have exponent two.",
+      "dependencies": "The witness domain uses four natural variables and the fixed coefficient arithmetic.",
+      "hypotheses": "Zero is permitted in all positions, and different indices may use different witnesses.",
+      "nonvacuity": "In the first branch, at n equal to one, x equals one and y, z, w equal zero.",
+      "quantifiers": "There exist four natural witnesses after n and the coefficient choice have been fixed.",
+      "scope_and_credit": "This is Sun's statement on line 8, limited to the 4 displayed coefficient choices.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The formulas permit the zero witness at the common boundary n equal to zero.",
+      "clause": "coeff",
+      "conclusion": "There must be a separate representation at every index for each admitted tuple.",
+      "definitions": "The permitted coefficients are the ordered tuples (1, 2, 4), (2, 1, 1), (6, 1, 1), (6, 1, 6).",
+      "dependencies": "Ordered product membership fixes the coefficients without a permutation convention.",
+      "hypotheses": "Membership restricts the natural coefficient variables to exactly the positive constants in the list.",
+      "nonvacuity": "The list is nonempty and each admitted tuple is witnessed at least at zero.",
+      "quantifiers": "All listed coefficient tuples and all natural indices are tested, with witnesses inside both quantifiers.",
+      "scope_and_credit": "This is Sun's statement on line 8, limited to the 4 displayed coefficient choices.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "No extra coefficient choices occur at the beginning or end of the finite list.",
+      "clause": "choices",
+      "conclusion": "The single list-based target retains all explicit coefficient specializations in the source.",
+      "definitions": "The coefficient list in source order is (1, 2, 4), (2, 1, 1), (6, 1, 1), (6, 1, 6).",
+      "dependencies": "Finite list membership checks the coefficient values and the positions of all terms.",
+      "hypotheses": "The associated denominators are the fixed list {5}, so each can be cleared by multiplication.",
+      "nonvacuity": "Every listed choice contributes a distinct explicit branch, all with a zero-index representation.",
+      "quantifiers": "Exactly 4 coefficient choices are considered, and each must work for every natural index.",
+      "scope_and_credit": "This is Sun's statement on line 8, limited to the 4 displayed coefficient choices.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At n equal to zero, setting all four variables to zero verifies the equation in every branch.",
+      "clause": "identity",
+      "conclusion": "The original rational representation holds with the four source exponents and corresponding weights.",
+      "definitions": "The formula multiplies the index and the two terms outside the fraction by the denominator in the fixed list {5}.",
+      "dependencies": "Natural addition, multiplication and exponentiation suffice, with no truncated natural-number division.",
+      "hypotheses": "Positivity of each denominator makes the integral equality equivalent to the rational equation and enforces exact division.",
+      "nonvacuity": "In the first branch, at n equal to one, x equals one and y, z, w equal zero.",
+      "quantifiers": "The cleared equation must hold for the existential witnesses for every admitted choice and n.",
+      "scope_and_credit": "This is Sun's statement on line 8, limited to the 4 displayed coefficient choices.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7f8c8ba07e8799342273245975ac783f80cbd14d8c69b9bf45cd67e561e19fbc",
+  "repository": "lean4human/L4H-20261225-092338-1D6B-SunFourQuarticTriples",
+  "reviewer_operation": "site-review-bDp7kxDuJWHIcYqRsrXhT2kh4MGChncXE_lBbuDQm4Q",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Revision 35, line 8, fixes four ordered coefficient triples and denominator five. In each case the target quantifies over all nonnegative inputs and requires four nonnegative variables satisfying the exact equation, with the final square coefficient one.",
+  "source_digest": "1375aae0d082d92fff5df1c3e12475aff112af6eafd9b86f94f981bde67454f6",
+  "target_id": "proposition"
+}

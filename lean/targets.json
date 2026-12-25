@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "109e78f55ed1c9405a0f486e1523c2d106056980026b84a23035b9e06f7463de",
-      "source": {
-        "revision": "3fbb8c71bd3d64a4dc8671052f7389861da85fc7",
-        "path": "README.md",
-        "sha256": "1375aae0d082d92fff5df1c3e12475aff112af6eafd9b86f94f981bde67454f6",
-        "authors": [
-          "Zhi-Wei Sun"
-        ],
-        "locator": "Zhi-Wei Sun, OEIS A349945, revision thirty-five, line eight, Conjecture two for the four ordered triples.",
-        "prior_credit": "Zhi-Wei Sun posed the second conjecture. Smaran Reddy Damugatla reports computational checks for all four choices."
-      },
       "reading": {
         "en": {
           "statement": "For each $(a,b,c)\\in\\{(1,2,4),(2,1,1),(6,1,1),(6,1,6)\\}$ and every nonnegative integer $n$, are there nonnegative integers $x,y,z,w$ such that\n$$n=ax^4+by^2+\\frac{cz^4+w^2}{5}\\,?$$",
@@ -35,7 +23,43 @@
           "title": "分母为五的四次幂与平方和的四组系数",
           "value": "问题考察分母固定时，改变各项权重能否保持对所有非负整数的表示能力。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Every listed choice is required. The index may be zero. There is no numerical cutoff.",
+        "correspondence": {
+          "conclusion": "There are four nonnegative integers giving this index under the specified weights.",
+          "correspondence": "Multiplication by the specified positive denominator enforces exact division. Tuple membership fixes the coefficient order. Existential quantification follows the coefficient choice and the input.",
+          "definitions": "The index and all four coordinates are nonnegative integers. Tuples are ordered and repetitions are allowed.",
+          "hypotheses": "One of the explicitly listed positive coefficient tuples and an arbitrary nonnegative index.",
+          "reviewer": "site-review-bDp7kxDuJWHIcYqRsrXhT2kh4MGChncXE_lBbuDQm4Q",
+          "scope": "Every listed choice is required. The index may be zero. There is no numerical cutoff.",
+          "source_statement": "For each $(a,b,c)\\in\\{(1,2,4),(2,1,1),(6,1,1),(6,1,6)\\}$ and every nonnegative integer $n$, are there nonnegative integers $x,y,z,w$ such that\n$$n=ax^4+by^2+\\frac{cz^4+w^2}{5}\\,?$$"
+        },
+        "dependencies": "Natural number arithmetic, powers, ordered tuples and lists.",
+        "domains": "The index and all four coordinates are nonnegative integers. Tuples are ordered and repetitions are allowed.",
+        "evidence": {
+          "audit_sha256": "6a947c57028fff90a514dabc475d77e3abd3cc7798fc5d7ccdb98f1f90fae91a",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7f8c8ba07e8799342273245975ac783f80cbd14d8c69b9bf45cd67e561e19fbc"
+        },
+        "nonvacuity": "Every listed coefficient tuple consists of positive integers. Four zeros represent zero for every choice.",
+        "preparer": "site-publication-3fbb8c71bd3d64a4dc8671052f7389861da85fc7",
+        "reviewer": "site-review-bDp7kxDuJWHIcYqRsrXhT2kh4MGChncXE_lBbuDQm4Q",
+        "source_sha256": "1375aae0d082d92fff5df1c3e12475aff112af6eafd9b86f94f981bde67454f6",
+        "target_digest": "109e78f55ed1c9405a0f486e1523c2d106056980026b84a23035b9e06f7463de"
+      },
+      "source": {
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A349945, revision thirty-five, line eight, Conjecture two for the four ordered triples.",
+        "path": "README.md",
+        "prior_credit": "Zhi-Wei Sun posed the second conjecture. Smaran Reddy Damugatla reports computational checks for all four choices.",
+        "revision": "3fbb8c71bd3d64a4dc8671052f7389861da85fc7",
+        "sha256": "1375aae0d082d92fff5df1c3e12475aff112af6eafd9b86f94f981bde67454f6"
+      },
+      "state": "ready",
+      "target_digest": "109e78f55ed1c9405a0f486e1523c2d106056980026b84a23035b9e06f7463de"
     }
   }
 }
