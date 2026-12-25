@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Each n = 0,1,2,...",
+      "id": "inputs",
+      "lean_fragment": "∀ n : Nat",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "x,y,z,w nonnegative integers",
+      "id": "witness",
+      "lean_fragment": "∃ x y z w : Nat",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "(a,b,c) is among the four triples",
+      "id": "coeff",
+      "lean_fragment": "∀ a b c : Nat, (a, b, c) ∈",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "(1,2,4), (2,1,1), (6,1,1), (6,1,6)",
+      "id": "choices",
+      "lean_fragment": "[(1, 2, 4), (2, 1, 1), (6, 1, 1), (6, 1, 6)]",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a*x^4 + b*y^2 + (c*z^4 + w^2)/5",
+      "id": "identity",
+      "lean_fragment": "5 * n = 5 * (a * x ^ 4 + b * y ^ 2) + c * z ^ 4 + w ^ 2",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-3fbb8c71bd3d64a4dc8671052f7389861da85fc7",
+  "reading": {
+    "en": {
+      "contribution": "The question tests universality after varying the weights while keeping a common denominator.",
+      "credit": "Zhi-Wei Sun posed the second conjecture. Smaran Reddy Damugatla reports computational checks for all four choices.",
+      "motivation": "A finite computation supports each choice, but the quantifier extends over all nonnegative integers.",
+      "statement": "For each $(a,b,c)\\in\\{(1,2,4),(2,1,1),(6,1,1),(6,1,6)\\}$ and every nonnegative integer $n$, are there nonnegative integers $x,y,z,w$ such that\n$$n=ax^4+by^2+\\frac{cz^4+w^2}{5}\\,?$$",
+      "title": "Four choices of coefficients for fourth powers and squares with denominator five"
+    },
+    "zh": {
+      "contribution": "问题考察分母固定时，改变各项权重能否保持对所有非负整数的表示能力。",
+      "credit": "孙智伟提出第二个猜想。Smaran Reddy Damugatla 报告了四组系数的计算检验。",
+      "motivation": "有限计算支持每种取法，猜想则涉及所有非负整数。",
+      "statement": "对每个 $(a,b,c)\\in\\{(1,2,4),(2,1,1),(6,1,1),(6,1,6)\\}$ 和每个非负整数 $n$，是否都存在非负整数 $x,y,z,w$ 满足\n$$n=ax^4+by^2+\\frac{cz^4+w^2}{5}\\,?$$",
+      "title": "分母为五的四次幂与平方和的四组系数"
+    }
+  },
+  "repository": "lean4human/L4H-20261225-092338-1D6B-SunFourQuarticTriples",
+  "review_scope": {
+    "boundary_cases": "Every listed choice is required. The index may be zero. There is no numerical cutoff.",
+    "correspondence": {
+      "conclusion": "There are four nonnegative integers giving this index under the specified weights.",
+      "correspondence": "Multiplication by the specified positive denominator enforces exact division. Tuple membership fixes the coefficient order. Existential quantification follows the coefficient choice and the input.",
+      "definitions": "The index and all four coordinates are nonnegative integers. Tuples are ordered and repetitions are allowed.",
+      "hypotheses": "One of the explicitly listed positive coefficient tuples and an arbitrary nonnegative index.",
+      "reviewer": "site-review-bDp7kxDuJWHIcYqRsrXhT2kh4MGChncXE_lBbuDQm4Q",
+      "scope": "Every listed choice is required. The index may be zero. There is no numerical cutoff.",
+      "source_statement": "For each $(a,b,c)\\in\\{(1,2,4),(2,1,1),(6,1,1),(6,1,6)\\}$ and every nonnegative integer $n$, are there nonnegative integers $x,y,z,w$ such that\n$$n=ax^4+by^2+\\frac{cz^4+w^2}{5}\\,?$$"
+    },
+    "dependencies": "Natural number arithmetic, powers, ordered tuples and lists.",
+    "domains": "The index and all four coordinates are nonnegative integers. Tuples are ordered and repetitions are allowed.",
+    "nonvacuity": "Every listed coefficient tuple consists of positive integers. Four zeros represent zero for every choice.",
+    "preparer": "site-publication-3fbb8c71bd3d64a4dc8671052f7389861da85fc7",
+    "reviewer": "site-review-bDp7kxDuJWHIcYqRsrXhT2kh4MGChncXE_lBbuDQm4Q",
+    "source_sha256": "1375aae0d082d92fff5df1c3e12475aff112af6eafd9b86f94f981bde67454f6",
+    "target_digest": "109e78f55ed1c9405a0f486e1523c2d106056980026b84a23035b9e06f7463de"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Zhi-Wei Sun"
+    ],
+    "locator": "Zhi-Wei Sun, OEIS A349945, revision thirty-five, line eight, Conjecture two for the four ordered triples.",
+    "path": "README.md",
+    "prior_credit": "Zhi-Wei Sun posed the second conjecture. Smaran Reddy Damugatla reports computational checks for all four choices.",
+    "revision": "3fbb8c71bd3d64a4dc8671052f7389861da85fc7",
+    "sha256": "1375aae0d082d92fff5df1c3e12475aff112af6eafd9b86f94f981bde67454f6"
+  },
+  "source_digest": "1375aae0d082d92fff5df1c3e12475aff112af6eafd9b86f94f981bde67454f6",
+  "sources": {
+    "README.md": {
+      "sha256": "1375aae0d082d92fff5df1c3e12475aff112af6eafd9b86f94f981bde67454f6"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Init\n\ndef wishpool_target_prop : Prop :=\n  ∀ a b c : Nat, (a, b, c) ∈ ([(1, 2, 4), (2, 1, 1), (6, 1, 1), (6, 1, 6)] : List (Nat × Nat × Nat)) →\n    ∀ n : Nat, ∃ x y z w : Nat,\n      5 * n = 5 * (a * x ^ 4 + b * y ^ 2) + c * z ^ 4 + w ^ 2\n",
+    "state": "preparing",
+    "target_digest": "109e78f55ed1c9405a0f486e1523c2d106056980026b84a23035b9e06f7463de"
+  },
+  "target_id": "proposition"
+}
