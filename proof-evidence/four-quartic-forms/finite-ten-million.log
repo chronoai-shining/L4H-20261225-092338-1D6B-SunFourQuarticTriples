@@ -1,0 +1,8 @@
+family 1,1,1,1,5 singleton 0 singleton 8 singleton 128 singleton 2048 singleton 32768 singleton 524288 singleton 8388608 limit 10000000 missing=0 unique=7
+family 1,2,4,1,5 singleton 0 singleton 11 singleton 12 singleton 15 singleton 30 singleton 57 singleton 62 singleton 270 limit 10000000 missing=0 unique=8
+family 2,1,1,1,5 singleton 0 singleton 60 limit 10000000 missing=0 unique=2
+family 6,1,1,1,5 singleton 0 singleton 3 limit 10000000 missing=0 unique=2
+family 6,1,6,1,5 singleton 0 singleton 1 singleton 2 singleton 5 singleton 8 singleton 13 singleton 16 singleton 19 singleton 23 singleton 32 singleton 40 singleton 43 singleton 80 singleton 82 singleton 128 limit 10000000 missing=0 unique=76
+family 1,1,4,2,3 singleton 0 singleton 15 singleton 30 singleton 46 singleton 62 singleton 78 singleton 111 singleton 590 limit 10000000 missing=0 unique=8
+family 4,1,1,2,3 singleton 0 singleton 2 singleton 3 singleton 18 singleton 45 singleton 50 singleton 78 singleton 210 singleton 312 limit 10000000 missing=0 unique=9
+family 1,1,19,1,4900 singleton 0 singleton 7 singleton 22 singleton 119 singleton 184 singleton 220 limit 10000000 missing=0 unique=6
